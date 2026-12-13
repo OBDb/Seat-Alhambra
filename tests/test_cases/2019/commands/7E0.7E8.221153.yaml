@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ALHAMBRA_PQ35_DPF_OIL_ASH_VOL: 0.1
   response: 7E805621153000A
+- expected_values:
+    ALHAMBRA_PQ35_DPF_OIL_ASH_VOL: 0.13
+  response: 7E805621153000D

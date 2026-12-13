@@ -4,5 +4,5 @@ test_cases:
     ALHAMBRA_VSS: 13
   response: 7E80462F40D0D
 - expected_values:
-    ALHAMBRA_VSS: 91
-  response: 7E80462F40D5B
+    ALHAMBRA_VSS: 117
+  response: 7E80462F40D75
