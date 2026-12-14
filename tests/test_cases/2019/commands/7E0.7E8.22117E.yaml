@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22117E
+test_cases:
+- expected_values:
+    ALHAMBRA_PQ35_TURB_ACT_1_B1: 25.62
+  response: 7E80562117E0A02
+- expected_values:
+    ALHAMBRA_PQ35_TURB_ACT_1_B1: 45.24
+  response: 7E80562117E11AC
+- expected_values:
+    ALHAMBRA_PQ35_TURB_ACT_1_B1: 81.92
+  response: 7E80562117E2000

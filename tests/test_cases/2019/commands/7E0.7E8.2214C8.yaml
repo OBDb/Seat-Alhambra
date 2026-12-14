@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2214C8
+test_cases:
+- expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_2_START: 28.38
+  response: 7E8056214C8058B
+- expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_2_START: 32.96
+  response: 7E8056214C80670
+- expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_2_START: 40.84
+  response: 7E8056214C807FA

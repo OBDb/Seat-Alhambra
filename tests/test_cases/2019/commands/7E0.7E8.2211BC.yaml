@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211BC
+test_cases:
+- expected_values:
+    ALHAMBRA_PQ35_OIL_LVL: 51.136
+  response: 7E8056211BC31F0
+- expected_values:
+    ALHAMBRA_PQ35_OIL_LVL: 52.136
+  response: 7E8056211BC32EA
+- expected_values:
+    ALHAMBRA_PQ35_OIL_LVL: 52.668
+  response: 7E8056211BC336F

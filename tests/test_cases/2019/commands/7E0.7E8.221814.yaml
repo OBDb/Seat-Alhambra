@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221814
+test_cases:
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_MASS_I_SPEC: 8.4
+  response: '7E8056218140054'
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_MASS_I_SPEC: 14.7
+  response: '7E8056218140093'
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_MASS_I_SPEC: 31.4
+  response: 7E805621814013A

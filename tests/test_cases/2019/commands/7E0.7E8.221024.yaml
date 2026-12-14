@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221024
+test_cases:
+- expected_values:
+    ALHAMBRA_MQB_AIR_MASS_1: 134.4
+  response: '7E8056210240540'
+- expected_values:
+    ALHAMBRA_MQB_AIR_MASS_1: 134.6
+  response: '7E8056210240542'
+- expected_values:
+    ALHAMBRA_MQB_AIR_MASS_1: 147.1
+  response: 7E80562102405BF

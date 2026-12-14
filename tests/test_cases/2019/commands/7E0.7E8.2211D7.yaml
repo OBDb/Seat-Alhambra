@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211D7
+test_cases:
+- expected_values:
+    ALHAMBRA_HIGH_FUEL_P_CMD: 6.368
+  response: 7E8056211D731C0
+- expected_values:
+    ALHAMBRA_HIGH_FUEL_P_CMD: 9.9945
+  response: 7E8056211D74E15
+- expected_values:
+    ALHAMBRA_HIGH_FUEL_P_CMD: 10.007
+  response: 7E8056211D74E2E

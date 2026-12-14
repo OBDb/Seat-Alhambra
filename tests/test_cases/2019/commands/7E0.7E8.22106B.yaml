@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22106B
+test_cases:
+- expected_values:
+    ALHAMBRA_PQ35_LIM_TRQ: 120
+  response: 7E80562106B04B0
+- expected_values:
+    ALHAMBRA_PQ35_LIM_TRQ: 248.1
+  response: 7E80562106B09B1
+- expected_values:
+    ALHAMBRA_PQ35_LIM_TRQ: 357
+  response: 7E80562106B0DF2

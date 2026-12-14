@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221148
+test_cases:
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C3: 3140
+  response: 7E8056211480C44
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C3: 3363
+  response: 7E8056211480D23
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C3: 3465
+  response: 7E8056211480D89

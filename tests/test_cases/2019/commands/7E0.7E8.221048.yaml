@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221048
+test_cases:
+- expected_values:
+    ALHAMBRA_AC_COMP_REFRIGERANT_P: 4000
+  response: 7E80562104807D0

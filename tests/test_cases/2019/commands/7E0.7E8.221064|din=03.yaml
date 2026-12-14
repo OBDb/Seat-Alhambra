@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221064|din=03
+test_cases:
+- expected_values:
+    ALHAMBRA_ECT_ENG_OUTLET_CALC: 90
+  response: 7E8056210640E2F
+- expected_values:
+    ALHAMBRA_ECT_ENG_OUTLET_CALC: 90.8
+  response: 7E8056210640E37

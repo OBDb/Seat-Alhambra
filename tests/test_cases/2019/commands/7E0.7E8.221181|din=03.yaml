@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221181|din=03
+test_cases:
+- expected_values:
+    ALHAMBRA_HIGH_P_TURBOCHARGER: 48.85
+  response: '7E8056211811315'
+- expected_values:
+    ALHAMBRA_HIGH_P_TURBOCHARGER: 89.74
+  response: 7E805621181230E

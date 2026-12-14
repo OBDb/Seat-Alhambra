@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211E6
+test_cases:
+- expected_values:
+    ALHAMBRA_MQB_DPF_EXH_VOL: 137.8
+  response: 7E8056211E60562
+- expected_values:
+    ALHAMBRA_MQB_DPF_EXH_VOL: 671.3
+  response: 7E8056211E61A39
+- expected_values:
+    ALHAMBRA_MQB_DPF_EXH_VOL: 856.5
+  response: 7E8056211E62175

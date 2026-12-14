@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221117|din=03
+test_cases:
+- expected_values:
+    ALHAMBRA_CLT_FAN_1_ACTIVATION_1117: 10
+  response: 7E80562111703E8
+- expected_values:
+    ALHAMBRA_CLT_FAN_1_ACTIVATION_1117: 24.42
+  response: 7E805621117098A

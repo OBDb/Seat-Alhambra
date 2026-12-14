@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211AC
+test_cases:
+- expected_values:
+    ALHAMBRA_MAF_THROUGH_THROTTLE: 6429.4
+  response: 7E8056211ACFB26
+- expected_values:
+    ALHAMBRA_MAF_THROUGH_THROTTLE: 6461.9
+  response: 7E8056211ACFC6B
+- expected_values:
+    ALHAMBRA_MAF_THROUGH_THROTTLE: 6543.4
+  response: 7E8056211ACFF9A

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2210EA
+test_cases:
+- expected_values:
+    ALHAMBRA_OPEN_CAM_SHFT_ANG: -99.4
+  response: 7E8056210EAFC1E
+- expected_values:
+    ALHAMBRA_OPEN_CAM_SHFT_ANG: -86.7
+  response: 7E8056210EAFC9D
+- expected_values:
+    ALHAMBRA_OPEN_CAM_SHFT_ANG: -79.6
+  response: 7E8056210EAFCE4

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211D0
+test_cases:
+- expected_values:
+    ALHAMBRA_TCO_1_ST: -26
+  response: 7E8056211D00E38
+- expected_values:
+    ALHAMBRA_TCO_1_ST: -7
+  response: 7E8056211D02125
+- expected_values:
+    ALHAMBRA_TCO_1_ST: 1
+  response: 7E8056211D0297C

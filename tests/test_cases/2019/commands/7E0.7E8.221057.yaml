@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221057
+test_cases:
+- expected_values:
+    ALHAMBRA_PQ35_CHG_P: 6.177
+  response: '7E8056210571821'
+- expected_values:
+    ALHAMBRA_PQ35_CHG_P: 6.372
+  response: 7E80562105718E4
+- expected_values:
+    ALHAMBRA_PQ35_CHG_P: 8.821
+  response: '7E8056210572275'

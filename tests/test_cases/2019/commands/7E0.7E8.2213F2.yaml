@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2213F2
+test_cases:
+- expected_values:
+    ALHAMBRA_IGA_CYL_KNK_0: -48
+  response: 7E8076213F200030C01
+- expected_values:
+    ALHAMBRA_IGA_CYL_KNK_0: -48
+  response: 7E8076213F200030C05
+- expected_values:
+    ALHAMBRA_IGA_CYL_KNK_0: -48
+  response: 7E8076213F200030C11
