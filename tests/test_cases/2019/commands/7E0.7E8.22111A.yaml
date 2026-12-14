@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22111A
+test_cases:
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_FLOW: 3.37
+  response: 7E80562111A0151
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_FLOW: 6
+  response: 7E80562111A0258
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_FLOW: 9.14
+  response: 7E80562111A0392

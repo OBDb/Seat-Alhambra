@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2210F9
+test_cases:
+- expected_values:
+    ALHAMBRA_PQ35_DPF_OUT_T: 553.4
+  response: 7E8056210F92049
+- expected_values:
+    ALHAMBRA_PQ35_DPF_OUT_T: 586.9
+  response: 7E8056210F92198
+- expected_values:
+    ALHAMBRA_PQ35_DPF_OUT_T: 606.3
+  response: 7E8056210F9225A

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211A6
+test_cases:
+- expected_values:
+    ALHAMBRA_PQ35_LIM_ACCEL_PED: 66.9
+  response: 7E8056211A6029D
+- expected_values:
+    ALHAMBRA_PQ35_LIM_ACCEL_PED: 243.1
+  response: 7E8056211A6097F
+- expected_values:
+    ALHAMBRA_PQ35_LIM_ACCEL_PED: 263.8
+  response: 7E8056211A60A4E

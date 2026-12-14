@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221AD5
+test_cases:
+- expected_values:
+    ALHAMBRA_MQB_DPF_INLET_LAMBDA_VALUE: 1.289
+  response: 7E805621AD50509
+- expected_values:
+    ALHAMBRA_MQB_DPF_INLET_LAMBDA_VALUE: 1.374
+  response: 7E805621AD5055E
+- expected_values:
+    ALHAMBRA_MQB_DPF_INLET_LAMBDA_VALUE: 1.474
+  response: 7E805621AD505C2

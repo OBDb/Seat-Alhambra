@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211C8
+test_cases:
+- expected_values:
+    ALHAMBRA_LOW_FUEL_P_ACT: 539.9
+  response: 7E8056211C81517
+- expected_values:
+    ALHAMBRA_LOW_FUEL_P_ACT: 558.4
+  response: 7E8056211C815D0
+- expected_values:
+    ALHAMBRA_LOW_FUEL_P_ACT: 578.3
+  response: 7E8056211C81697

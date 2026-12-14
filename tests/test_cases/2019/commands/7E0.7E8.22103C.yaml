@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22103C
+test_cases:
+- expected_values:
+    ALHAMBRA_MQB_INT_MAN_P: 1227
+  response: 7E80562103C04CB
+- expected_values:
+    ALHAMBRA_MQB_INT_MAN_P: 1240
+  response: 7E80562103C04D8
+- expected_values:
+    ALHAMBRA_MQB_INT_MAN_P: 1751
+  response: 7E80562103C06D7

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221341
+test_cases:
+- expected_values:
+    ALHAMBRA_PQ35_CAMS_END: 2737
+  response: '7E8056213413575'
+- expected_values:
+    ALHAMBRA_PQ35_CAMS_END: 2737.4
+  response: '7E8056213413577'
+- expected_values:
+    ALHAMBRA_PQ35_CAMS_END: 2738.4
+  response: 7E805621341357C

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22116A
+test_cases:
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_P_HIGH_CMD: 325000
+  response: 7E80562116A0CB2
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_P_HIGH_CMD: 371800
+  response: 7E80562116A0E86
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_P_HIGH_CMD: 1217400
+  response: 7E80562116A2F8E

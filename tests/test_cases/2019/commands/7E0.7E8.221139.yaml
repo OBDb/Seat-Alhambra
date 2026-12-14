@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221139
+test_cases:
+- expected_values:
+    ALHAMBRA_MEAN_INJ_QUANTITY: 5.66
+  response: '7E8056211390236'
+- expected_values:
+    ALHAMBRA_MEAN_INJ_QUANTITY: 6.19
+  response: 7E805621139026B
+- expected_values:
+    ALHAMBRA_MEAN_INJ_QUANTITY: 24.02
+  response: '7E8056211390962'

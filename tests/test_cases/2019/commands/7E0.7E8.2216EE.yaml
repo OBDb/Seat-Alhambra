@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2216EE
+test_cases:
+- expected_values:
+    ALHAMBRA_BOOST_P_ACTUATOR_CMD: 62.60877
+  response: 7E8056216EE1409
+- expected_values:
+    ALHAMBRA_BOOST_P_ACTUATOR_CMD: 64.50083
+  response: 7E8056216EE14A4
+- expected_values:
+    ALHAMBRA_BOOST_P_ACTUATOR_CMD: 71.11692
+  response: 7E8056216EE16C2

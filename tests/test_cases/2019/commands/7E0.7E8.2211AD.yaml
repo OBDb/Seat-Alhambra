@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211AD
+test_cases:
+- expected_values:
+    ALHAMBRA_MAF_CMD: 452
+  response: 7E8056211AD11A8
+- expected_values:
+    ALHAMBRA_MAF_CMD: 464.2
+  response: 7E8056211AD1222
+- expected_values:
+    ALHAMBRA_MAF_CMD: 547.4
+  response: 7E8056211AD1562

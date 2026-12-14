@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2216ED
+test_cases:
+- expected_values:
+    ALHAMBRA_CHG_P_REGULATOR_HI: 10.6
+  response: 7E8056216ED0035
+- expected_values:
+    ALHAMBRA_CHG_P_REGULATOR_HI: 30.6
+  response: 7E8056216ED0099
+- expected_values:
+    ALHAMBRA_CHG_P_REGULATOR_HI: 83
+  response: 7E8056216ED019F

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22102A
+test_cases:
+- expected_values:
+    ALHAMBRA_ACCEL_PEDAL_SENS_1_V: 0
+  response: 7E80562102A0000
+- expected_values:
+    ALHAMBRA_ACCEL_PEDAL_SENS_1_V: 972.4
+  response: 7E80562102A12FE
+- expected_values:
+    ALHAMBRA_ACCEL_PEDAL_SENS_1_V: 1172.8
+  response: 7E80562102A16E8

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22102E
+test_cases:
+- expected_values:
+    ALHAMBRA_PQ35_ACCEL_PED_2: 1036
+  response: 7E80562102E143C
+- expected_values:
+    ALHAMBRA_PQ35_ACCEL_PED_2: 1055.6
+  response: 7E80562102E149E
+- expected_values:
+    ALHAMBRA_PQ35_ACCEL_PED_2: 1207
+  response: 7E80562102E1793

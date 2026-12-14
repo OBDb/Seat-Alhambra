@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211B9
+test_cases:
+- expected_values:
+    ALHAMBRA_OIL_P_VLV_SWITCH: 9
+  response: 7E8046211B909
+- expected_values:
+    ALHAMBRA_OIL_P_VLV_SWITCH: 25
+  response: 7E8046211B919
+- expected_values:
+    ALHAMBRA_OIL_P_VLV_SWITCH: 31
+  response: 7E8046211B91F

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211CC
+test_cases:
+- expected_values:
+    ALHAMBRA_BOOST_REGULATOR_FEEDBACK: 45.63
+  response: 7E8056211CC11D3
+- expected_values:
+    ALHAMBRA_BOOST_REGULATOR_FEEDBACK: 65.12
+  response: 7E8056211CC1970
+- expected_values:
+    ALHAMBRA_BOOST_REGULATOR_FEEDBACK: 76.01
+  response: 7E8056211CC1DB1

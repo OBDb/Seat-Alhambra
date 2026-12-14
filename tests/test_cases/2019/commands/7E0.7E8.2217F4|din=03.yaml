@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2217F4|din=03
+test_cases:
+- expected_values:
+    ALHAMBRA_LOW_P_EGR_CLOSING: 94.4458
+  response: 7E8056217F401C7
+- expected_values:
+    ALHAMBRA_LOW_P_EGR_CLOSING: 88.61084
+  response: 7E8056217F403A5
