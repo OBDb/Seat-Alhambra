@@ -7,5 +7,26 @@ test_cases:
     ALHAMBRA_PQ35_MAIN_INJ_DURATION: 0.3116
   response: 7E8056214CF030B
 - expected_values:
+    ALHAMBRA_PQ35_MAIN_INJ_DURATION: 0.3552
+  response: 7E8056214CF0378
+- expected_values:
+    ALHAMBRA_PQ35_MAIN_INJ_DURATION: 0.3656
+  response: 7E8056214CF0392
+- expected_values:
+    ALHAMBRA_PQ35_MAIN_INJ_DURATION: 0.368
+  response: 7E8056214CF0398
+- expected_values:
+    ALHAMBRA_PQ35_MAIN_INJ_DURATION: 0.3812
+  response: 7E8056214CF03B9
+- expected_values:
+    ALHAMBRA_PQ35_MAIN_INJ_DURATION: 0.3864
+  response: 7E8056214CF03C6
+- expected_values:
+    ALHAMBRA_PQ35_MAIN_INJ_DURATION: 0.41
+  response: 7E8056214CF0401
+- expected_values:
+    ALHAMBRA_PQ35_MAIN_INJ_DURATION: 0.4208
+  response: 7E8056214CF041C
+- expected_values:
     ALHAMBRA_PQ35_MAIN_INJ_DURATION: 0.4272
   response: 7E8056214CF042C

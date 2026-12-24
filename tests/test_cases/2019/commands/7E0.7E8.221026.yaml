@@ -4,8 +4,29 @@ test_cases:
     ALHAMBRA_MQB_MAF_1_B1_RAW: 475.5
   response: '7E8056210261293'
 - expected_values:
+    ALHAMBRA_MQB_MAF_1_B1_RAW: 555.6
+  response: 7E80562102615B4
+- expected_values:
+    ALHAMBRA_MQB_MAF_1_B1_RAW: 571.7
+  response: '7E8056210261655'
+- expected_values:
+    ALHAMBRA_MQB_MAF_1_B1_RAW: 604.4
+  response: 7E805621026179C
+- expected_values:
+    ALHAMBRA_MQB_MAF_1_B1_RAW: 608.6
+  response: 7E80562102617C6
+- expected_values:
+    ALHAMBRA_MQB_MAF_1_B1_RAW: 609.4
+  response: 7E80562102617CE
+- expected_values:
     ALHAMBRA_MQB_MAF_1_B1_RAW: 610.1
   response: 7E80562102617D5
+- expected_values:
+    ALHAMBRA_MQB_MAF_1_B1_RAW: 617.2
+  response: 7E805621026181C
+- expected_values:
+    ALHAMBRA_MQB_MAF_1_B1_RAW: 634.2
+  response: 7E80562102618C6
 - expected_values:
     ALHAMBRA_MQB_MAF_1_B1_RAW: 1004.9
   response: '7E8056210262741'

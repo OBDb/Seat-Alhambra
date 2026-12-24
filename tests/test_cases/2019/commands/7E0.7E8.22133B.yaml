@@ -7,5 +7,26 @@ test_cases:
     ALHAMBRA_PQ35_CAMS_SPD: 1203.3
   response: 7E80562133B0FAB
 - expected_values:
+    ALHAMBRA_PQ35_CAMS_SPD: 1286.7
+  response: 7E80562133B10C1
+- expected_values:
+    ALHAMBRA_PQ35_CAMS_SPD: 1291.2
+  response: 7E80562133B10D0
+- expected_values:
+    ALHAMBRA_PQ35_CAMS_SPD: 1291.5
+  response: 7E80562133B10D1
+- expected_values:
+    ALHAMBRA_PQ35_CAMS_SPD: 1292.7
+  response: 7E80562133B10D5
+- expected_values:
+    ALHAMBRA_PQ35_CAMS_SPD: 1293.3
+  response: 7E80562133B10D7
+- expected_values:
+    ALHAMBRA_PQ35_CAMS_SPD: 1296.6
+  response: 7E80562133B10E2
+- expected_values:
+    ALHAMBRA_PQ35_CAMS_SPD: 1319.7
+  response: 7E80562133B112F
+- expected_values:
     ALHAMBRA_PQ35_CAMS_SPD: 1432.2
   response: 7E80562133B12A6

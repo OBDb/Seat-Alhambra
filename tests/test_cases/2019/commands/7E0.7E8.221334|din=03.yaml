@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.221334|din=03
 test_cases:
 - expected_values:
+    ALHAMBRA_HIGH_P_EGR_ACTUATOR: 12.18
+  response: 7E80562133404C2
+- expected_values:
+    ALHAMBRA_HIGH_P_EGR_ACTUATOR: 12.19
+  response: 7E80562133404C3
+- expected_values:
     ALHAMBRA_HIGH_P_EGR_ACTUATOR: 12.27
   response: 7E80562133404CB
 - expected_values:

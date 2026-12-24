@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ALHAMBRA_IGA_CYL_KNK_3: -48
   response: 7E8076213F5000021D6
+- expected_values:
+    ALHAMBRA_IGA_CYL_KNK_3: -48
+  response: 7E8076213F5000021EA

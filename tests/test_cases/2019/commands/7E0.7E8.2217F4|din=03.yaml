@@ -6,3 +6,21 @@ test_cases:
 - expected_values:
     ALHAMBRA_LOW_P_EGR_CLOSING: 88.61084
   response: 7E8056217F403A5
+- expected_values:
+    ALHAMBRA_LOW_P_EGR_CLOSING: 52.06299
+  response: 7E8056217F40F57
+- expected_values:
+    ALHAMBRA_LOW_P_EGR_CLOSING: 51.83105
+  response: 7E8056217F40F6A
+- expected_values:
+    ALHAMBRA_LOW_P_EGR_CLOSING: 50.14648
+  response: 7E8056217F40FF4
+- expected_values:
+    ALHAMBRA_LOW_P_EGR_CLOSING: 50
+  response: 7E8056217F41000
+- expected_values:
+    ALHAMBRA_LOW_P_EGR_CLOSING: 46.48438
+  response: 7E8056217F41120
+- expected_values:
+    ALHAMBRA_LOW_P_EGR_CLOSING: 44.71436
+  response: 7E8056217F411B1

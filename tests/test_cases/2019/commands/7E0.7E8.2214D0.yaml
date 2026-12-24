@@ -1,6 +1,21 @@
 command_id: 7E0.7E8.2214D0
 test_cases:
 - expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_1_DURATION: 0.134
+  response: 7E8056214D0014F
+- expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_1_DURATION: 0.1344
+  response: 7E8056214D00150
+- expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_1_DURATION: 0.1352
+  response: 7E8056214D00152
+- expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_1_DURATION: 0.1356
+  response: 7E8056214D00153
+- expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_1_DURATION: 0.1364
+  response: 7E8056214D00155
+- expected_values:
     ALHAMBRA_PQ35_PRE_INJ_1_DURATION: 0.1396
   response: 7E8056214D0015D
 - expected_values:

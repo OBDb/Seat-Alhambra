@@ -7,5 +7,8 @@ test_cases:
     ALHAMBRA_KNOCK_RETARD_2: 12
   response: 7E8056210E610FD
 - expected_values:
+    ALHAMBRA_KNOCK_RETARD_2: 12
+  response: 7E8056210E610FE
+- expected_values:
     ALHAMBRA_KNOCK_RETARD_2: 12.75
   response: 7E8056210E61125

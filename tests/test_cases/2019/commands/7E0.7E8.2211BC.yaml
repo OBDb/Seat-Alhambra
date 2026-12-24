@@ -9,3 +9,21 @@ test_cases:
 - expected_values:
     ALHAMBRA_PQ35_OIL_LVL: 52.668
   response: 7E8056211BC336F
+- expected_values:
+    ALHAMBRA_PQ35_OIL_LVL: 53.068
+  response: 7E8056211BC33D3
+- expected_values:
+    ALHAMBRA_PQ35_OIL_LVL: 53.136
+  response: 7E8056211BC33E4
+- expected_values:
+    ALHAMBRA_PQ35_OIL_LVL: 53.2
+  response: 7E8056211BC33F4
+- expected_values:
+    ALHAMBRA_PQ35_OIL_LVL: 53.536
+  response: 7E8056211BC3448
+- expected_values:
+    ALHAMBRA_PQ35_OIL_LVL: 54.136
+  response: 7E8056211BC34DE
+- expected_values:
+    ALHAMBRA_PQ35_OIL_LVL: 55.468
+  response: 7E8056211BC362B

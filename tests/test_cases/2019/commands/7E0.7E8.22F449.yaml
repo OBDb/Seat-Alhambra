@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22F449
 test_cases:
 - expected_values:
+    ALHAMBRA_ACCEL_PEDAL_POS_1: 14.5098
+  response: 7E80462F44925
+- expected_values:
     ALHAMBRA_ACCEL_PEDAL_POS_1: 14.90196
   response: 7E80462F44926
 - expected_values:

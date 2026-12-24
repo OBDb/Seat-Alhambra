@@ -7,5 +7,26 @@ test_cases:
     ALHAMBRA_MQB_AIR_MASS_1: 134.6
   response: '7E8056210240542'
 - expected_values:
+    ALHAMBRA_MQB_AIR_MASS_1: 145.2
+  response: 7E80562102405AC
+- expected_values:
     ALHAMBRA_MQB_AIR_MASS_1: 147.1
   response: 7E80562102405BF
+- expected_values:
+    ALHAMBRA_MQB_AIR_MASS_1: 148.1
+  response: 7E80562102405C9
+- expected_values:
+    ALHAMBRA_MQB_AIR_MASS_1: 156
+  response: '7E8056210240618'
+- expected_values:
+    ALHAMBRA_MQB_AIR_MASS_1: 156.8
+  response: '7E8056210240620'
+- expected_values:
+    ALHAMBRA_MQB_AIR_MASS_1: 156.9
+  response: '7E8056210240621'
+- expected_values:
+    ALHAMBRA_MQB_AIR_MASS_1: 157.2
+  response: '7E8056210240624'
+- expected_values:
+    ALHAMBRA_MQB_AIR_MASS_1: 162.9
+  response: 7E805621024065D

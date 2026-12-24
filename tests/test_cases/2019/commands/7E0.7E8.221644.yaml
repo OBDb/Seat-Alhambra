@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ALHAMBRA_LATERAL_ACCEL: 19.79
   response: 7E80562164407BB
+- expected_values:
+    ALHAMBRA_LATERAL_ACCEL: 19.82
+  response: 7E80562164407BE

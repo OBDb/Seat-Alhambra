@@ -4,8 +4,29 @@ test_cases:
     ALHAMBRA_CHG_P_REGULATOR_HI: 10.6
   response: 7E8056216ED0035
 - expected_values:
+    ALHAMBRA_CHG_P_REGULATOR_HI: 27.6
+  response: 7E8056216ED008A
+- expected_values:
+    ALHAMBRA_CHG_P_REGULATOR_HI: 30.2
+  response: 7E8056216ED0097
+- expected_values:
+    ALHAMBRA_CHG_P_REGULATOR_HI: 30.4
+  response: 7E8056216ED0098
+- expected_values:
     ALHAMBRA_CHG_P_REGULATOR_HI: 30.6
   response: 7E8056216ED0099
+- expected_values:
+    ALHAMBRA_CHG_P_REGULATOR_HI: 31
+  response: 7E8056216ED009B
+- expected_values:
+    ALHAMBRA_CHG_P_REGULATOR_HI: 32.2
+  response: 7E8056216ED00A1
+- expected_values:
+    ALHAMBRA_CHG_P_REGULATOR_HI: 36
+  response: 7E8056216ED00B4
+- expected_values:
+    ALHAMBRA_CHG_P_REGULATOR_HI: 37.6
+  response: 7E8056216ED00BC
 - expected_values:
     ALHAMBRA_CHG_P_REGULATOR_HI: 83
   response: 7E8056216ED019F

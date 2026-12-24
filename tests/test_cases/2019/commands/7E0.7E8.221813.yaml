@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ALHAMBRA_MQB_EGR_VALVE_1_B1_MASS_I_SPEC: 0
   response: '7E8056218130000'
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_1_B1_MASS_I_SPEC: 2.9
+  response: 7E805621813001D

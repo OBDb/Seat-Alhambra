@@ -4,8 +4,29 @@ test_cases:
     ALHAMBRA_MISFIRES_1000REV_C3: 3140
   response: 7E8056211480C44
 - expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C3: 3328
+  response: 7E8056211480D00
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C3: 3349
+  response: 7E8056211480D15
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C3: 3359
+  response: 7E8056211480D1F
+- expected_values:
     ALHAMBRA_MISFIRES_1000REV_C3: 3363
   response: 7E8056211480D23
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C3: 3372
+  response: 7E8056211480D2C
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C3: 3382
+  response: 7E8056211480D36
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C3: 3399
+  response: 7E8056211480D47
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C3: 3424
+  response: 7E8056211480D60
 - expected_values:
     ALHAMBRA_MISFIRES_1000REV_C3: 3465
   response: 7E8056211480D89

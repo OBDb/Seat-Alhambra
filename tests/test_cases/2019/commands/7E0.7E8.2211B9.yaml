@@ -4,8 +4,14 @@ test_cases:
     ALHAMBRA_OIL_P_VLV_SWITCH: 9
   response: 7E8046211B909
 - expected_values:
+    ALHAMBRA_OIL_P_VLV_SWITCH: 24
+  response: 7E8046211B918
+- expected_values:
     ALHAMBRA_OIL_P_VLV_SWITCH: 25
   response: 7E8046211B919
+- expected_values:
+    ALHAMBRA_OIL_P_VLV_SWITCH: 28
+  response: 7E8046211B91C
 - expected_values:
     ALHAMBRA_OIL_P_VLV_SWITCH: 31
   response: 7E8046211B91F

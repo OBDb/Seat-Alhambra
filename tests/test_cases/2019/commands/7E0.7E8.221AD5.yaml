@@ -9,3 +9,24 @@ test_cases:
 - expected_values:
     ALHAMBRA_MQB_DPF_INLET_LAMBDA_VALUE: 1.474
   response: 7E805621AD505C2
+- expected_values:
+    ALHAMBRA_MQB_DPF_INLET_LAMBDA_VALUE: 1.5
+  response: 7E805621AD505DC
+- expected_values:
+    ALHAMBRA_MQB_DPF_INLET_LAMBDA_VALUE: 1.501
+  response: 7E805621AD505DD
+- expected_values:
+    ALHAMBRA_MQB_DPF_INLET_LAMBDA_VALUE: 1.519
+  response: 7E805621AD505EF
+- expected_values:
+    ALHAMBRA_MQB_DPF_INLET_LAMBDA_VALUE: 1.54
+  response: 7E805621AD50604
+- expected_values:
+    ALHAMBRA_MQB_DPF_INLET_LAMBDA_VALUE: 1.569
+  response: 7E805621AD50621
+- expected_values:
+    ALHAMBRA_MQB_DPF_INLET_LAMBDA_VALUE: 1.607
+  response: 7E805621AD50647
+- expected_values:
+    ALHAMBRA_MQB_DPF_INLET_LAMBDA_VALUE: 1.82
+  response: 7E805621AD5071C

@@ -1,8 +1,29 @@
 command_id: 7E0.7E8.2211AC
 test_cases:
 - expected_values:
+    ALHAMBRA_MAF_THROUGH_THROTTLE: 6422.3
+  response: 7E8056211ACFADF
+- expected_values:
+    ALHAMBRA_MAF_THROUGH_THROTTLE: 6427.5
+  response: 7E8056211ACFB13
+- expected_values:
     ALHAMBRA_MAF_THROUGH_THROTTLE: 6429.4
   response: 7E8056211ACFB26
+- expected_values:
+    ALHAMBRA_MAF_THROUGH_THROTTLE: 6431.7
+  response: 7E8056211ACFB3D
+- expected_values:
+    ALHAMBRA_MAF_THROUGH_THROTTLE: 6442.5
+  response: 7E8056211ACFBA9
+- expected_values:
+    ALHAMBRA_MAF_THROUGH_THROTTLE: 6443
+  response: 7E8056211ACFBAE
+- expected_values:
+    ALHAMBRA_MAF_THROUGH_THROTTLE: 6455.4
+  response: 7E8056211ACFC2A
+- expected_values:
+    ALHAMBRA_MAF_THROUGH_THROTTLE: 6455.5
+  response: 7E8056211ACFC2B
 - expected_values:
     ALHAMBRA_MAF_THROUGH_THROTTLE: 6461.9
   response: 7E8056211ACFC6B

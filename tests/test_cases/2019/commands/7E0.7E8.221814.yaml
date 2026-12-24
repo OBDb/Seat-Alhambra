@@ -9,3 +9,24 @@ test_cases:
 - expected_values:
     ALHAMBRA_MQB_EGR_VALVE_2_B1_MASS_I_SPEC: 31.4
   response: 7E805621814013A
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_MASS_I_SPEC: 53.4
+  response: '7E8056218140216'
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_MASS_I_SPEC: 74.1
+  response: 7E80562181402E5
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_MASS_I_SPEC: 74.6
+  response: 7E80562181402EA
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_MASS_I_SPEC: 74.9
+  response: 7E80562181402ED
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_MASS_I_SPEC: 78.4
+  response: '7E8056218140310'
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_MASS_I_SPEC: 79.7
+  response: 7E805621814031D
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_MASS_I_SPEC: 82.8
+  response: 7E805621814033C

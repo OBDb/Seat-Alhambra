@@ -1,11 +1,32 @@
 command_id: 7E0.7E8.22111A
 test_cases:
 - expected_values:
+    ALHAMBRA_PQ35_FUEL_FLOW: 0.58
+  response: 7E80562111A003A
+- expected_values:
     ALHAMBRA_PQ35_FUEL_FLOW: 3.37
   response: 7E80562111A0151
 - expected_values:
     ALHAMBRA_PQ35_FUEL_FLOW: 6
   response: 7E80562111A0258
 - expected_values:
+    ALHAMBRA_PQ35_FUEL_FLOW: 8.26
+  response: 7E80562111A033A
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_FLOW: 8.71
+  response: 7E80562111A0367
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_FLOW: 8.8
+  response: 7E80562111A0370
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_FLOW: 8.98
+  response: 7E80562111A0382
+- expected_values:
     ALHAMBRA_PQ35_FUEL_FLOW: 9.14
   response: 7E80562111A0392
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_FLOW: 9.31
+  response: 7E80562111A03A3
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_FLOW: 9.59
+  response: 7E80562111A03BF

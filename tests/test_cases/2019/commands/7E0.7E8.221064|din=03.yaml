@@ -4,5 +4,17 @@ test_cases:
     ALHAMBRA_ECT_ENG_OUTLET_CALC: 90
   response: 7E8056210640E2F
 - expected_values:
+    ALHAMBRA_ECT_ENG_OUTLET_CALC: 90.5
+  response: 7E8056210640E34
+- expected_values:
+    ALHAMBRA_ECT_ENG_OUTLET_CALC: 90.6
+  response: 7E8056210640E35
+- expected_values:
+    ALHAMBRA_ECT_ENG_OUTLET_CALC: 90.7
+  response: 7E8056210640E36
+- expected_values:
     ALHAMBRA_ECT_ENG_OUTLET_CALC: 90.8
   response: 7E8056210640E37
+- expected_values:
+    ALHAMBRA_ECT_ENG_OUTLET_CALC: 90.9
+  response: 7E8056210640E38

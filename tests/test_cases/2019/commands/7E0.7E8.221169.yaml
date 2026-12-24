@@ -9,3 +9,24 @@ test_cases:
 - expected_values:
     ALHAMBRA_PQ35_FUEL_P_HIGH: 1246400
   response: 7E80562116930B0
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_P_HIGH: 1843100
+  response: 7E80562116947FF
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_P_HIGH: 1848500
+  response: '7E8056211694835'
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_P_HIGH: 1851100
+  response: 7E805621169484F
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_P_HIGH: 1870000
+  response: 7E805621169490C
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_P_HIGH: 1878100
+  response: 7E805621169495D
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_P_HIGH: 1886100
+  response: 7E80562116949AD
+- expected_values:
+    ALHAMBRA_PQ35_FUEL_P_HIGH: 1913100
+  response: 7E8056211694ABB

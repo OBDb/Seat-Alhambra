@@ -9,3 +9,24 @@ test_cases:
 - expected_values:
     ALHAMBRA_MQB_EGR_VALVE_2_B1_FLOW: 9.2
   response: 7E805621313005C
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_FLOW: 60.7
+  response: 7E805621313025F
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_FLOW: 71.2
+  response: 7E80562131302C8
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_FLOW: 74
+  response: 7E80562131302E4
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_FLOW: 76.7
+  response: 7E80562131302FF
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_FLOW: 77.3
+  response: '7E8056213130305'
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_FLOW: 78.1
+  response: 7E805621313030D
+- expected_values:
+    ALHAMBRA_MQB_EGR_VALVE_2_B1_FLOW: 79
+  response: '7E8056213130316'
