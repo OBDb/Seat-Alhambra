@@ -4,6 +4,27 @@ test_cases:
     ALHAMBRA_PQ35_PRE_INJ_1_START: 4.1
   response: 7E8056214C700CD
 - expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_1_START: 12.36
+  response: 7E8056214C7026A
+- expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_1_START: 12.38
+  response: 7E8056214C7026B
+- expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_1_START: 12.56
+  response: 7E8056214C70274
+- expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_1_START: 12.9
+  response: 7E8056214C70285
+- expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_1_START: 13.2
+  response: 7E8056214C70294
+- expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_1_START: 13.4
+  response: 7E8056214C7029E
+- expected_values:
+    ALHAMBRA_PQ35_PRE_INJ_1_START: 14
+  response: 7E8056214C702BC
+- expected_values:
     ALHAMBRA_PQ35_PRE_INJ_1_START: 22.1
   response: 7E8056214C70451
 - expected_values:

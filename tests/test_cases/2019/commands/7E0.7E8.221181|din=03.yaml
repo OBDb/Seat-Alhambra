@@ -4,5 +4,11 @@ test_cases:
     ALHAMBRA_HIGH_P_TURBOCHARGER: 48.85
   response: '7E8056211811315'
 - expected_values:
+    ALHAMBRA_HIGH_P_TURBOCHARGER: 66.36
+  response: 7E80562118119EC
+- expected_values:
+    ALHAMBRA_HIGH_P_TURBOCHARGER: 66.57
+  response: 7E8056211811A01
+- expected_values:
     ALHAMBRA_HIGH_P_TURBOCHARGER: 89.74
   response: 7E805621181230E

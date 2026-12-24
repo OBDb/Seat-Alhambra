@@ -9,3 +9,24 @@ test_cases:
 - expected_values:
     ALHAMBRA_MAF_CMD: 547.4
   response: 7E8056211AD1562
+- expected_values:
+    ALHAMBRA_MAF_CMD: 843
+  response: 7E8056211AD20EE
+- expected_values:
+    ALHAMBRA_MAF_CMD: 1104.5
+  response: 7E8056211AD2B25
+- expected_values:
+    ALHAMBRA_MAF_CMD: 1116.7
+  response: 7E8056211AD2B9F
+- expected_values:
+    ALHAMBRA_MAF_CMD: 1141.2
+  response: 7E8056211AD2C94
+- expected_values:
+    ALHAMBRA_MAF_CMD: 1188.1
+  response: 7E8056211AD2E69
+- expected_values:
+    ALHAMBRA_MAF_CMD: 1204.7
+  response: 7E8056211AD2F0F
+- expected_values:
+    ALHAMBRA_MAF_CMD: 1222.2
+  response: 7E8056211AD2FBE

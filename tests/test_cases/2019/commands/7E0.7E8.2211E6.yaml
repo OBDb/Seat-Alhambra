@@ -4,6 +4,27 @@ test_cases:
     ALHAMBRA_MQB_DPF_EXH_VOL: 137.8
   response: 7E8056211E60562
 - expected_values:
+    ALHAMBRA_MQB_DPF_EXH_VOL: 416.5
+  response: 7E8056211E61045
+- expected_values:
+    ALHAMBRA_MQB_DPF_EXH_VOL: 420
+  response: 7E8056211E61068
+- expected_values:
+    ALHAMBRA_MQB_DPF_EXH_VOL: 425.1
+  response: 7E8056211E6109B
+- expected_values:
+    ALHAMBRA_MQB_DPF_EXH_VOL: 432.3
+  response: 7E8056211E610E3
+- expected_values:
+    ALHAMBRA_MQB_DPF_EXH_VOL: 432.6
+  response: 7E8056211E610E6
+- expected_values:
+    ALHAMBRA_MQB_DPF_EXH_VOL: 433.9
+  response: 7E8056211E610F3
+- expected_values:
+    ALHAMBRA_MQB_DPF_EXH_VOL: 471.7
+  response: 7E8056211E6126D
+- expected_values:
     ALHAMBRA_MQB_DPF_EXH_VOL: 671.3
   response: 7E8056211E61A39
 - expected_values:

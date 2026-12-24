@@ -4,5 +4,8 @@ test_cases:
     ALHAMBRA_PQ35_INJ_DEV_CYL_2: 0.02
   response: '7E8056211050002'
 - expected_values:
+    ALHAMBRA_PQ35_INJ_DEV_CYL_2: 0.11
+  response: 7E805621105000B
+- expected_values:
     ALHAMBRA_PQ35_INJ_DEV_CYL_2: -0.24
   response: 7E805621105FFE8

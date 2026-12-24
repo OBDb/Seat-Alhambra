@@ -9,3 +9,21 @@ test_cases:
 - expected_values:
     ALHAMBRA_OPEN_CAM_SHFT_ANG: -79.6
   response: 7E8056210EAFCE4
+- expected_values:
+    ALHAMBRA_OPEN_CAM_SHFT_ANG: -73.8
+  response: 7E8056210EAFD1E
+- expected_values:
+    ALHAMBRA_OPEN_CAM_SHFT_ANG: -72.8
+  response: 7E8056210EAFD28
+- expected_values:
+    ALHAMBRA_OPEN_CAM_SHFT_ANG: -72.6
+  response: 7E8056210EAFD2A
+- expected_values:
+    ALHAMBRA_OPEN_CAM_SHFT_ANG: -72.3
+  response: 7E8056210EAFD2D
+- expected_values:
+    ALHAMBRA_OPEN_CAM_SHFT_ANG: -72.1
+  response: 7E8056210EAFD2F
+- expected_values:
+    ALHAMBRA_OPEN_CAM_SHFT_ANG: -69.8
+  response: 7E8056210EAFD46

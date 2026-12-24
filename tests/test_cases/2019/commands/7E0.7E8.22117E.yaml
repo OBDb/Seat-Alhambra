@@ -7,5 +7,26 @@ test_cases:
     ALHAMBRA_PQ35_TURB_ACT_1_B1: 45.24
   response: 7E80562117E11AC
 - expected_values:
+    ALHAMBRA_PQ35_TURB_ACT_1_B1: 62.05
+  response: 7E80562117E183D
+- expected_values:
+    ALHAMBRA_PQ35_TURB_ACT_1_B1: 65.05
+  response: 7E80562117E1969
+- expected_values:
+    ALHAMBRA_PQ35_TURB_ACT_1_B1: 66.59
+  response: 7E80562117E1A03
+- expected_values:
+    ALHAMBRA_PQ35_TURB_ACT_1_B1: 67.66
+  response: 7E80562117E1A6E
+- expected_values:
+    ALHAMBRA_PQ35_TURB_ACT_1_B1: 67.98
+  response: 7E80562117E1A8E
+- expected_values:
+    ALHAMBRA_PQ35_TURB_ACT_1_B1: 68.05
+  response: 7E80562117E1A95
+- expected_values:
+    ALHAMBRA_PQ35_TURB_ACT_1_B1: 68.65
+  response: 7E80562117E1AD1
+- expected_values:
     ALHAMBRA_PQ35_TURB_ACT_1_B1: 81.92
   response: 7E80562117E2000

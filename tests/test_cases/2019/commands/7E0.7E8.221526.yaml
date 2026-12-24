@@ -1,8 +1,23 @@
 command_id: 7E0.7E8.221526
 test_cases:
 - expected_values:
+    ALHAMBRA_MQB_NOX_CONC_BEHIND_TURBO: 89
+  response: '7E8056215260059'
+- expected_values:
+    ALHAMBRA_MQB_NOX_CONC_BEHIND_TURBO: 90
+  response: 7E805621526005A
+- expected_values:
+    ALHAMBRA_MQB_NOX_CONC_BEHIND_TURBO: 91
+  response: 7E805621526005B
+- expected_values:
+    ALHAMBRA_MQB_NOX_CONC_BEHIND_TURBO: 100
+  response: '7E8056215260064'
+- expected_values:
     ALHAMBRA_MQB_NOX_CONC_BEHIND_TURBO: 110
   response: 7E805621526006E
+- expected_values:
+    ALHAMBRA_MQB_NOX_CONC_BEHIND_TURBO: 135
+  response: '7E8056215260087'
 - expected_values:
     ALHAMBRA_MQB_NOX_CONC_BEHIND_TURBO: 153
   response: '7E8056215260099'

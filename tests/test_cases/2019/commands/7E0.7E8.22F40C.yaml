@@ -7,5 +7,26 @@ test_cases:
     ALHAMBRA_RPM: 1815.5
   response: 7E80562F40C1C5E
 - expected_values:
+    ALHAMBRA_RPM: 2134.5
+  response: 7E80562F40C215A
+- expected_values:
+    ALHAMBRA_RPM: 2148.5
+  response: 7E80562F40C2192
+- expected_values:
+    ALHAMBRA_RPM: 2151
+  response: 7E80562F40C219C
+- expected_values:
+    ALHAMBRA_RPM: 2154
+  response: 7E80562F40C21A8
+- expected_values:
+    ALHAMBRA_RPM: 2154.5
+  response: 7E80562F40C21AA
+- expected_values:
+    ALHAMBRA_RPM: 2156.5
+  response: 7E80562F40C21B2
+- expected_values:
+    ALHAMBRA_RPM: 2158.5
+  response: 7E80562F40C21BA
+- expected_values:
     ALHAMBRA_RPM: 2710
   response: 7E80562F40C2A58

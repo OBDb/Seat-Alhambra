@@ -9,3 +9,24 @@ test_cases:
 - expected_values:
     ALHAMBRA_MQB_INT_MAN_P: 1751
   response: 7E80562103C06D7
+- expected_values:
+    ALHAMBRA_MQB_INT_MAN_P: 1934
+  response: 7E80562103C078E
+- expected_values:
+    ALHAMBRA_MQB_INT_MAN_P: 1956
+  response: 7E80562103C07A4
+- expected_values:
+    ALHAMBRA_MQB_INT_MAN_P: 1989
+  response: 7E80562103C07C5
+- expected_values:
+    ALHAMBRA_MQB_INT_MAN_P: 1993
+  response: 7E80562103C07C9
+- expected_values:
+    ALHAMBRA_MQB_INT_MAN_P: 2001
+  response: 7E80562103C07D1
+- expected_values:
+    ALHAMBRA_MQB_INT_MAN_P: 2018
+  response: 7E80562103C07E2
+- expected_values:
+    ALHAMBRA_MQB_INT_MAN_P: 2026
+  response: 7E80562103C07EA

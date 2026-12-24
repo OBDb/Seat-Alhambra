@@ -7,5 +7,17 @@ test_cases:
     ALHAMBRA_HIGH_FUEL_P_CMD: 9.9945
   response: 7E8056211D74E15
 - expected_values:
+    ALHAMBRA_HIGH_FUEL_P_CMD: 9.997
+  response: 7E8056211D74E1A
+- expected_values:
+    ALHAMBRA_HIGH_FUEL_P_CMD: 9.9995
+  response: 7E8056211D74E1F
+- expected_values:
+    ALHAMBRA_HIGH_FUEL_P_CMD: 10.002
+  response: 7E8056211D74E24
+- expected_values:
+    ALHAMBRA_HIGH_FUEL_P_CMD: 10.0045
+  response: 7E8056211D74E29
+- expected_values:
     ALHAMBRA_HIGH_FUEL_P_CMD: 10.007
   response: 7E8056211D74E2E

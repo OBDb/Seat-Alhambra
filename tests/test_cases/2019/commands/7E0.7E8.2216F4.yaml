@@ -2,4 +2,22 @@ command_id: 7E0.7E8.2216F4
 test_cases:
 - expected_values:
     ALHAMBRA_PISTON_COOLING: 3
+  response: 7E8056216F40324
+- expected_values:
+    ALHAMBRA_PISTON_COOLING: 3
+  response: 7E8056216F40327
+- expected_values:
+    ALHAMBRA_PISTON_COOLING: 3
+  response: 7E8056216F4033C
+- expected_values:
+    ALHAMBRA_PISTON_COOLING: 3
+  response: 7E8056216F4034F
+- expected_values:
+    ALHAMBRA_PISTON_COOLING: 3
+  response: 7E8056216F40351
+- expected_values:
+    ALHAMBRA_PISTON_COOLING: 3
+  response: 7E8056216F40363
+- expected_values:
+    ALHAMBRA_PISTON_COOLING: 3
   response: 7E8056216F403B4

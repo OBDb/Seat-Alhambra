@@ -4,6 +4,9 @@ test_cases:
     ALHAMBRA_CYL_HEAD_T: 423.98
   response: 7E805621065132F
 - expected_values:
+    ALHAMBRA_CYL_HEAD_T: 428.48
+  response: '7E8056210651348'
+- expected_values:
     ALHAMBRA_CYL_HEAD_T: 432.8
   response: '7E8056210651360'
 - expected_values:

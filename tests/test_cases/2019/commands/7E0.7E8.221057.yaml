@@ -9,3 +9,24 @@ test_cases:
 - expected_values:
     ALHAMBRA_PQ35_CHG_P: 8.821
   response: '7E8056210572275'
+- expected_values:
+    ALHAMBRA_PQ35_CHG_P: 9.717
+  response: 7E80562105725F5
+- expected_values:
+    ALHAMBRA_PQ35_CHG_P: 9.799
+  response: '7E8056210572647'
+- expected_values:
+    ALHAMBRA_PQ35_CHG_P: 9.95
+  response: 7E80562105726DE
+- expected_values:
+    ALHAMBRA_PQ35_CHG_P: 9.966
+  response: 7E80562105726EE
+- expected_values:
+    ALHAMBRA_PQ35_CHG_P: 10.026
+  response: 7E805621057272A
+- expected_values:
+    ALHAMBRA_PQ35_CHG_P: 10.127
+  response: 7E805621057278F
+- expected_values:
+    ALHAMBRA_PQ35_CHG_P: 10.145
+  response: 7E80562105727A1

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ALHAMBRA_EARLY_IGN_CNT_CYL_4: 10544
   response: '7E8056217242930'
+- expected_values:
+    ALHAMBRA_EARLY_IGN_CNT_CYL_4: 10586
+  response: 7E805621724295A

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ALHAMBRA_OIL_P_SWITCH_VLV: 0
   response: 7E8046213B800
+- expected_values:
+    ALHAMBRA_OIL_P_SWITCH_VLV: 1
+  response: 7E8046213B801

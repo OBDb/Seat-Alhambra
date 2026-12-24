@@ -7,5 +7,26 @@ test_cases:
     ALHAMBRA_MISFIRES_1000REV_C4: 1571
   response: '7E8056211490623'
 - expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C4: 1853
+  response: 7E805621149073D
+- expected_values:
     ALHAMBRA_MISFIRES_1000REV_C4: 1922
   response: '7E8056211490782'
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C4: 1930
+  response: 7E805621149078A
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C4: 1952
+  response: 7E80562114907A0
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C4: 1962
+  response: 7E80562114907AA
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C4: 1995
+  response: 7E80562114907CB
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C4: 2012
+  response: 7E80562114907DC
+- expected_values:
+    ALHAMBRA_MISFIRES_1000REV_C4: 2022
+  response: 7E80562114907E6

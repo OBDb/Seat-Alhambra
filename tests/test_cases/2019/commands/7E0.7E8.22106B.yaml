@@ -7,5 +7,26 @@ test_cases:
     ALHAMBRA_PQ35_LIM_TRQ: 248.1
   response: 7E80562106B09B1
 - expected_values:
+    ALHAMBRA_PQ35_LIM_TRQ: 283.4
+  response: 7E80562106B0B12
+- expected_values:
+    ALHAMBRA_PQ35_LIM_TRQ: 284.2
+  response: 7E80562106B0B1A
+- expected_values:
+    ALHAMBRA_PQ35_LIM_TRQ: 288.4
+  response: 7E80562106B0B44
+- expected_values:
+    ALHAMBRA_PQ35_LIM_TRQ: 288.8
+  response: 7E80562106B0B48
+- expected_values:
+    ALHAMBRA_PQ35_LIM_TRQ: 290.4
+  response: 7E80562106B0B58
+- expected_values:
+    ALHAMBRA_PQ35_LIM_TRQ: 294.1
+  response: 7E80562106B0B7D
+- expected_values:
+    ALHAMBRA_PQ35_LIM_TRQ: 294.5
+  response: 7E80562106B0B81
+- expected_values:
     ALHAMBRA_PQ35_LIM_TRQ: 357
   response: 7E80562106B0DF2

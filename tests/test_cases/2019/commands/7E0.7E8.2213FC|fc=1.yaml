@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ALHAMBRA_KNOCK_SENS_V_CYL_2: 0
   response: 7E8076213FC0000835D
+- expected_values:
+    ALHAMBRA_KNOCK_SENS_V_CYL_2: 0
+  response: 7E8076213FC00008399

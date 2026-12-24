@@ -7,5 +7,26 @@ test_cases:
     ALHAMBRA_TCO_1_SYS: -19
   response: 7E8056211CD1515
 - expected_values:
+    ALHAMBRA_TCO_1_SYS: -16
+  response: 7E8056211CD181C
+- expected_values:
+    ALHAMBRA_TCO_1_SYS: -15
+  response: 7E8056211CD1994
+- expected_values:
+    ALHAMBRA_TCO_1_SYS: -15
+  response: 7E8056211CD19EC
+- expected_values:
+    ALHAMBRA_TCO_1_SYS: -14
+  response: 7E8056211CD1A0D
+- expected_values:
+    ALHAMBRA_TCO_1_SYS: -14
+  response: 7E8056211CD1A17
+- expected_values:
+    ALHAMBRA_TCO_1_SYS: -14
+  response: 7E8056211CD1AC4
+- expected_values:
+    ALHAMBRA_TCO_1_SYS: -13
+  response: 7E8056211CD1B26
+- expected_values:
     ALHAMBRA_TCO_1_SYS: -9
   response: 7E8056211CD1FA6

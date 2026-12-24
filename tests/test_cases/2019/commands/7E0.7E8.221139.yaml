@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221139
 test_cases:
 - expected_values:
+    ALHAMBRA_MEAN_INJ_QUANTITY: 2.83
+  response: 7E805621139011B
+- expected_values:
     ALHAMBRA_MEAN_INJ_QUANTITY: 5.66
   response: '7E8056211390236'
 - expected_values:
@@ -9,3 +12,21 @@ test_cases:
 - expected_values:
     ALHAMBRA_MEAN_INJ_QUANTITY: 24.02
   response: '7E8056211390962'
+- expected_values:
+    ALHAMBRA_MEAN_INJ_QUANTITY: 27.94
+  response: 7E8056211390AEA
+- expected_values:
+    ALHAMBRA_MEAN_INJ_QUANTITY: 29.31
+  response: 7E8056211390B73
+- expected_values:
+    ALHAMBRA_MEAN_INJ_QUANTITY: 29.99
+  response: 7E8056211390BB7
+- expected_values:
+    ALHAMBRA_MEAN_INJ_QUANTITY: 30.26
+  response: 7E8056211390BD2
+- expected_values:
+    ALHAMBRA_MEAN_INJ_QUANTITY: 31.32
+  response: 7E8056211390C3C
+- expected_values:
+    ALHAMBRA_MEAN_INJ_QUANTITY: 32.24
+  response: 7E8056211390C98

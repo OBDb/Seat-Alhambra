@@ -1,6 +1,27 @@
 command_id: 7E0.7E8.2214F7
 test_cases:
 - expected_values:
+    ALHAMBRA_PQ35_EXHAUST_GAS_T_SENSOR_2: 339.1
+  response: 7E8056214F717EA
+- expected_values:
+    ALHAMBRA_PQ35_EXHAUST_GAS_T_SENSOR_2: 345.4
+  response: 7E8056214F71829
+- expected_values:
+    ALHAMBRA_PQ35_EXHAUST_GAS_T_SENSOR_2: 346.9
+  response: 7E8056214F71838
+- expected_values:
+    ALHAMBRA_PQ35_EXHAUST_GAS_T_SENSOR_2: 354.9
+  response: 7E8056214F71888
+- expected_values:
+    ALHAMBRA_PQ35_EXHAUST_GAS_T_SENSOR_2: 360.2
+  response: 7E8056214F718BD
+- expected_values:
+    ALHAMBRA_PQ35_EXHAUST_GAS_T_SENSOR_2: 365.5
+  response: 7E8056214F718F2
+- expected_values:
+    ALHAMBRA_PQ35_EXHAUST_GAS_T_SENSOR_2: 374.4
+  response: 7E8056214F7194B
+- expected_values:
     ALHAMBRA_PQ35_EXHAUST_GAS_T_SENSOR_2: 412.8
   response: 7E8056214F71ACB
 - expected_values:

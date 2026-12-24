@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.221187
 test_cases:
 - expected_values:
+    ALHAMBRA_ACCELERATION: 0.029
+  response: 7E805621187001D
+- expected_values:
+    ALHAMBRA_ACCELERATION: 0.194
+  response: 7E80562118700C2
+- expected_values:
     ALHAMBRA_ACCELERATION: 0.651
   response: 7E805621187028B
 - expected_values:
@@ -9,3 +15,18 @@ test_cases:
 - expected_values:
     ALHAMBRA_ACCELERATION: -0.068
   response: 7E805621187FFBC
+- expected_values:
+    ALHAMBRA_ACCELERATION: -0.051
+  response: 7E805621187FFCD
+- expected_values:
+    ALHAMBRA_ACCELERATION: -0.041
+  response: 7E805621187FFD7
+- expected_values:
+    ALHAMBRA_ACCELERATION: -0.031
+  response: 7E805621187FFE1
+- expected_values:
+    ALHAMBRA_ACCELERATION: -0.021
+  response: 7E805621187FFEB
+- expected_values:
+    ALHAMBRA_ACCELERATION: -0.001
+  response: 7E805621187FFFF

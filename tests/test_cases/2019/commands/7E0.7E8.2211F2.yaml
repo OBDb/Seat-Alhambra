@@ -1,6 +1,24 @@
 command_id: 7E0.7E8.2211F2
 test_cases:
 - expected_values:
+    ALHAMBRA_PQ35_MAIN_INJ_START: 1.42
+  response: 7E8056211F20047
+- expected_values:
+    ALHAMBRA_PQ35_MAIN_INJ_START: 1.44
+  response: 7E8056211F20048
+- expected_values:
+    ALHAMBRA_PQ35_MAIN_INJ_START: 1.52
+  response: 7E8056211F2004C
+- expected_values:
+    ALHAMBRA_PQ35_MAIN_INJ_START: 1.54
+  response: 7E8056211F2004D
+- expected_values:
+    ALHAMBRA_PQ35_MAIN_INJ_START: 1.6
+  response: 7E8056211F20050
+- expected_values:
+    ALHAMBRA_PQ35_MAIN_INJ_START: 1.64
+  response: 7E8056211F20052
+- expected_values:
     ALHAMBRA_PQ35_MAIN_INJ_START: 1.82
   response: 7E8056211F2005B
 - expected_values:

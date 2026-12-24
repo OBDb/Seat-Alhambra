@@ -1,6 +1,24 @@
 command_id: 7E0.7E8.221A6C|din=03
 test_cases:
 - expected_values:
+    ALHAMBRA_REDUCING_AGENT_TANK_ACT: 13.934
+  response: 7E805621A6C1B37
+- expected_values:
+    ALHAMBRA_REDUCING_AGENT_TANK_ACT: 13.96
+  response: 7E805621A6C1B44
+- expected_values:
+    ALHAMBRA_REDUCING_AGENT_TANK_ACT: 14.056
+  response: 7E805621A6C1B74
+- expected_values:
+    ALHAMBRA_REDUCING_AGENT_TANK_ACT: 14.068
+  response: 7E805621A6C1B7A
+- expected_values:
+    ALHAMBRA_REDUCING_AGENT_TANK_ACT: 14.07
+  response: 7E805621A6C1B7B
+- expected_values:
+    ALHAMBRA_REDUCING_AGENT_TANK_ACT: 14.078
+  response: 7E805621A6C1B7F
+- expected_values:
     ALHAMBRA_REDUCING_AGENT_TANK_ACT: 14.214
   response: 7E805621A6C1BC3
 - expected_values:
